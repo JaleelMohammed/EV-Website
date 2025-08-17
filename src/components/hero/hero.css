@@ -1,0 +1,62 @@
+.hero{
+    margin: 0px 120px;
+    margin-top: 90px;
+}
+.hero-text{
+    color:#fff;
+    font-size: 50px;
+    font-weight: 500;
+    line-height: 15px;
+}
+.hero-explore{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: fit-content;
+    margin-top: 90px;
+    padding: 2px;
+    padding-left: 20px;
+    border-radius: 60px;
+    background-color: #fff;
+    cursor: pointer;
+}
+.hero-explore p{
+    color: #292929;
+    font-size: 18px ;
+    font-weight: 500;
+}
+.hero-dot-play{
+    margin-top: 90px;
+    display: flex;
+    justify-content: space-between;
+}
+.hero-dots{
+    display: flex;
+    align-items: center;
+    gap: 23px;
+    list-style: none;
+}
+.hero-dot{
+    width: 15px;
+    height: 15px;
+    background-color: #ffff;
+    border-radius: 7.5px;
+    cursor: pointer;
+}
+.hero-dot.orange{
+    background: #fb4b4b;
+}
+.hero-play{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.hero-play{
+    color: #fff;
+    font-size: 19px;
+
+}
+.hero-play img{
+    width: 45px;
+    height: 45px;
+}
